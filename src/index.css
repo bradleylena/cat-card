@@ -1,0 +1,22 @@
+html {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.cards {
+  background-color: rgba(203, 186, 186, 0.367);
+  width: 200px;
+  color: white;
+  border-radius: 10px;
+  padding: 10px;
+}
+.cards img {
+  border-radius: 10px;
+  text-align: center;
+  margin-left: 15px;
+}
+.cards h1,
+.cards p {
+  text-align: center;
+  color: black;
+}
